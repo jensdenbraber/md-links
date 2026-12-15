@@ -1,0 +1,23 @@
+{
+  "name": "md-links",
+  "version": "0.1.0",
+  "description": "Finds broken relative links in Markdown files",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "md-links": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "start": "node src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
